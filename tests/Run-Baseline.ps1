@@ -1,4 +1,4 @@
-# Run in an isolated powershell.exe -NoProfile process. No imports of production module.
+# Run in an isolated powershell.exe -NoProfile process.
 [CmdletBinding()]
 param()
 $ErrorActionPreference = 'Stop'
